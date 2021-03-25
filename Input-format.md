@@ -1,7 +1,7 @@
 # License Plates
 You should send the plate information in the form of a byte stream not longer than 1000 characters in this format:
 `{
-    "VehicleType": "", //String, seadan, SUV, motorcycle, etc
+    "VehicleType": "", //String, seadan, SUV, motorcycle, etc \n
     "LicensePlate": "", //String, ABC123
     "LicensePlateConf": float between 0 and 1,
     "Make": "", //String
